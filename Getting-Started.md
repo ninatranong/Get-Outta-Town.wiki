@@ -7,5 +7,7 @@ To start using the Jupyter notebook (results.ipynb), you need to do 3 things (be
 3. Create a config.py file that looks like this:
 
 `token = 'Wikipedia API Token'
+
 app = 'Whatever your heart desires'
+
 OPENAI_API_KEY='I think you know what goes here'`
