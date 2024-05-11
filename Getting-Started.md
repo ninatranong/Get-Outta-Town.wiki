@@ -6,8 +6,8 @@ To start using the Jupyter notebook (results.ipynb), you need to do 3 things (be
 2. Set up your OpenAI API token (https://platform.openai.com/docs/quickstart)
 3. Create a config.py file that looks like this:
 
-`token = 'Wikipedia API Token'
-
+```
+token = 'Wikipedia API Token'
 app = 'Whatever your heart desires'
-
-OPENAI_API_KEY='I think you know what goes here'`
+OPENAI_API_KEY='I think you know what goes here'
+```
